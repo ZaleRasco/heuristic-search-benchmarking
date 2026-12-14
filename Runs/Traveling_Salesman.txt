@@ -1,0 +1,1028 @@
+-------------------------------------
+
+List of road connections: 
+Bangor -> {'Presque Isle': 435, 'Augusta': 919, 'Calais': 744, 'Portland': 111, 'Eastport': 996, 'Old Town': 292}
+Presque Isle -> {'Bangor': 435, 'Augusta': 826, 'Calais': 2, 'Portland': 224, 'Eastport': 534, 'Old Town': 563}
+Augusta -> {'Bangor': 919, 'Presque Isle': 826, 'Calais': 88, 'Portland': 62, 'Eastport': 223, 'Old Town': 747}
+Calais -> {'Bangor': 744, 'Presque Isle': 2, 'Augusta': 88, 'Portland': 673, 'Eastport': 771, 'Old Town': 996}
+Portland -> {'Bangor': 111, 'Presque Isle': 224, 'Augusta': 62, 'Calais': 673, 'Eastport': 225, 'Old Town': 380}
+Eastport -> {'Bangor': 996, 'Presque Isle': 534, 'Augusta': 223, 'Calais': 771, 'Portland': 225, 'Old Town': 622}
+Old Town -> {'Bangor': 292, 'Presque Isle': 563, 'Augusta': 747, 'Calais': 996, 'Portland': 380, 'Eastport': 622}
+
+Running uniform search...
+Found minimal tour after 235 nodes, with total distance 1504:
+Bangor -> Old Town -> Presque Isle -> Calais -> Augusta -> Eastport -> Portland -> Bangor
+
+Running A* search...
+Found minimal tour after 150 nodes, with total distance 1504:
+Bangor -> Old Town -> Presque Isle -> Calais -> Augusta -> Eastport -> Portland -> Bangor
+
+-------------------------------------
+
+List of road connections: 
+Gardiner -> {'South Portland': 790, 'Augusta': 58, 'Hallowell': 538, 'Saco': 512, 'Ellsworth': 829, 'Calais': 882}
+South Portland -> {'Gardiner': 790, 'Augusta': 361, 'Hallowell': 928, 'Saco': 106, 'Ellsworth': 617, 'Calais': 421}
+Augusta -> {'Gardiner': 58, 'South Portland': 361, 'Hallowell': 137, 'Saco': 794, 'Ellsworth': 864, 'Calais': 445}
+Hallowell -> {'Gardiner': 538, 'South Portland': 928, 'Augusta': 137, 'Saco': 355, 'Ellsworth': 84, 'Calais': 135}
+Saco -> {'Gardiner': 512, 'South Portland': 106, 'Augusta': 794, 'Hallowell': 355, 'Ellsworth': 338, 'Calais': 530}
+Ellsworth -> {'Gardiner': 829, 'South Portland': 617, 'Augusta': 864, 'Hallowell': 84, 'Saco': 338, 'Calais': 328}
+Calais -> {'Gardiner': 882, 'South Portland': 421, 'Augusta': 445, 'Hallowell': 135, 'Saco': 530, 'Ellsworth': 328}
+
+Running uniform search...
+Found minimal tour after 344 nodes, with total distance 1646:
+Gardiner -> Saco -> South Portland -> Calais -> Ellsworth -> Hallowell -> Augusta -> Gardiner
+
+Running A* search...
+Found minimal tour after 212 nodes, with total distance 1646:
+Gardiner -> Saco -> South Portland -> Calais -> Ellsworth -> Hallowell -> Augusta -> Gardiner
+
+-------------------------------------
+
+List of road connections: 
+Eastport -> {'Sanford': 940, 'Belfast': 689, 'South Portland': 754, 'Biddeford': 923, 'Saco': 662, 'Auburn': 466}
+Sanford -> {'Eastport': 940, 'Belfast': 160, 'South Portland': 199, 'Biddeford': 869, 'Saco': 336, 'Auburn': 366}
+Belfast -> {'Eastport': 689, 'Sanford': 160, 'South Portland': 636, 'Biddeford': 922, 'Saco': 115, 'Auburn': 870}
+South Portland -> {'Eastport': 754, 'Sanford': 199, 'Belfast': 636, 'Biddeford': 440, 'Saco': 14, 'Auburn': 928}
+Biddeford -> {'Eastport': 923, 'Sanford': 869, 'Belfast': 922, 'South Portland': 440, 'Saco': 845, 'Auburn': 358}
+Saco -> {'Eastport': 662, 'Sanford': 336, 'Belfast': 115, 'South Portland': 14, 'Biddeford': 845, 'Auburn': 633}
+Auburn -> {'Eastport': 466, 'Sanford': 366, 'Belfast': 870, 'South Portland': 928, 'Biddeford': 358, 'Saco': 633}
+
+Running uniform search...
+Found minimal tour after 598 nodes, with total distance 2400:
+Eastport -> Saco -> Belfast -> Sanford -> South Portland -> Biddeford -> Auburn -> Eastport
+
+Running A* search...
+Found minimal tour after 377 nodes, with total distance 2400:
+Eastport -> Saco -> Belfast -> Sanford -> South Portland -> Biddeford -> Auburn -> Eastport
+
+-------------------------------------
+
+List of road connections: 
+Waterville -> {'Auburn': 977, 'Calais': 863, 'Sanford': 513, 'Portland': 886, 'Bath': 472, 'Lewiston': 833}
+Auburn -> {'Waterville': 977, 'Calais': 701, 'Sanford': 827, 'Portland': 263, 'Bath': 835, 'Lewiston': 327}
+Calais -> {'Waterville': 863, 'Auburn': 701, 'Sanford': 717, 'Portland': 251, 'Bath': 759, 'Lewiston': 229}
+Sanford -> {'Waterville': 513, 'Auburn': 827, 'Calais': 717, 'Portland': 876, 'Bath': 602, 'Lewiston': 466}
+Portland -> {'Waterville': 886, 'Auburn': 263, 'Calais': 251, 'Sanford': 876, 'Bath': 63, 'Lewiston': 383}
+Bath -> {'Waterville': 472, 'Auburn': 835, 'Calais': 759, 'Sanford': 602, 'Portland': 63, 'Lewiston': 399}
+Lewiston -> {'Waterville': 833, 'Auburn': 327, 'Calais': 229, 'Sanford': 466, 'Portland': 383, 'Bath': 399}
+
+Running uniform search...
+Found minimal tour after 683 nodes, with total distance 2584:
+Waterville -> Sanford -> Calais -> Lewiston -> Auburn -> Portland -> Bath -> Waterville
+
+Running A* search...
+Found minimal tour after 382 nodes, with total distance 2584:
+Waterville -> Sanford -> Calais -> Lewiston -> Auburn -> Portland -> Bath -> Waterville
+
+-------------------------------------
+
+List of road connections: 
+Ellsworth -> {'Bangor': 889, 'Westbrook': 771, 'Rockland': 300, 'Saco': 689, 'Sanford': 79, 'Brewer': 684}
+Bangor -> {'Ellsworth': 889, 'Westbrook': 537, 'Rockland': 295, 'Saco': 733, 'Sanford': 378, 'Brewer': 51}
+Westbrook -> {'Ellsworth': 771, 'Bangor': 537, 'Rockland': 873, 'Saco': 991, 'Sanford': 438, 'Brewer': 309}
+Rockland -> {'Ellsworth': 300, 'Bangor': 295, 'Westbrook': 873, 'Saco': 913, 'Sanford': 255, 'Brewer': 764}
+Saco -> {'Ellsworth': 689, 'Bangor': 733, 'Westbrook': 991, 'Rockland': 913, 'Sanford': 451, 'Brewer': 955}
+Sanford -> {'Ellsworth': 79, 'Bangor': 378, 'Westbrook': 438, 'Rockland': 255, 'Saco': 451, 'Brewer': 593}
+Brewer -> {'Ellsworth': 684, 'Bangor': 51, 'Westbrook': 309, 'Rockland': 764, 'Saco': 955, 'Sanford': 593}
+
+Running uniform search...
+Found minimal tour after 574 nodes, with total distance 2476:
+Ellsworth -> Rockland -> Bangor -> Brewer -> Westbrook -> Saco -> Sanford -> Ellsworth
+
+Running A* search...
+Found minimal tour after 290 nodes, with total distance 2476:
+Ellsworth -> Rockland -> Bangor -> Brewer -> Westbrook -> Saco -> Sanford -> Ellsworth
+
+-------------------------------------
+
+List of road connections: 
+Biddeford -> {'Eastport': 342, 'Waterville': 313, 'Hallowell': 249, 'Bangor': 480, 'Gardiner': 922, 'Westbrook': 217}
+Eastport -> {'Biddeford': 342, 'Waterville': 825, 'Hallowell': 693, 'Bangor': 175, 'Gardiner': 245, 'Westbrook': 341}
+Waterville -> {'Biddeford': 313, 'Eastport': 825, 'Hallowell': 321, 'Bangor': 673, 'Gardiner': 370, 'Westbrook': 433}
+Hallowell -> {'Biddeford': 249, 'Eastport': 693, 'Waterville': 321, 'Bangor': 996, 'Gardiner': 484, 'Westbrook': 302}
+Bangor -> {'Biddeford': 480, 'Eastport': 175, 'Waterville': 673, 'Hallowell': 996, 'Gardiner': 563, 'Westbrook': 712}
+Gardiner -> {'Biddeford': 922, 'Eastport': 245, 'Waterville': 370, 'Hallowell': 484, 'Bangor': 563, 'Westbrook': 738}
+Westbrook -> {'Biddeford': 217, 'Eastport': 341, 'Waterville': 433, 'Hallowell': 302, 'Bangor': 712, 'Gardiner': 738}
+
+Running uniform search...
+Found minimal tour after 551 nodes, with total distance 2110:
+Biddeford -> Bangor -> Eastport -> Gardiner -> Waterville -> Hallowell -> Westbrook -> Biddeford
+
+Running A* search...
+Found minimal tour after 289 nodes, with total distance 2110:
+Biddeford -> Bangor -> Eastport -> Gardiner -> Waterville -> Hallowell -> Westbrook -> Biddeford
+
+-------------------------------------
+
+List of road connections: 
+Bangor -> {'Eastport': 817, 'Ellsworth': 43, 'Westbrook': 513, 'Calais': 368, 'Brewer': 336, 'Rockland': 444}
+Eastport -> {'Bangor': 817, 'Ellsworth': 274, 'Westbrook': 599, 'Calais': 966, 'Brewer': 71, 'Rockland': 388}
+Ellsworth -> {'Bangor': 43, 'Eastport': 274, 'Westbrook': 771, 'Calais': 725, 'Brewer': 917, 'Rockland': 517}
+Westbrook -> {'Bangor': 513, 'Eastport': 599, 'Ellsworth': 771, 'Calais': 985, 'Brewer': 240, 'Rockland': 244}
+Calais -> {'Bangor': 368, 'Eastport': 966, 'Ellsworth': 725, 'Westbrook': 985, 'Brewer': 265, 'Rockland': 757}
+Brewer -> {'Bangor': 336, 'Eastport': 71, 'Ellsworth': 917, 'Westbrook': 240, 'Calais': 265, 'Rockland': 56}
+Rockland -> {'Bangor': 444, 'Eastport': 388, 'Ellsworth': 517, 'Westbrook': 244, 'Calais': 757, 'Brewer': 56}
+
+Running uniform search...
+Found minimal tour after 376 nodes, with total distance 1822:
+Bangor -> Calais -> Brewer -> Westbrook -> Rockland -> Eastport -> Ellsworth -> Bangor
+
+Running A* search...
+Found minimal tour after 200 nodes, with total distance 1822:
+Bangor -> Calais -> Brewer -> Westbrook -> Rockland -> Eastport -> Ellsworth -> Bangor
+
+-------------------------------------
+
+List of road connections: 
+Caribou -> {'Saco': 379, 'Old Town': 881, 'Belfast': 583, 'Portland': 84, 'Augusta': 320, 'Bangor': 209}
+Saco -> {'Caribou': 379, 'Old Town': 901, 'Belfast': 83, 'Portland': 722, 'Augusta': 875, 'Bangor': 277}
+Old Town -> {'Caribou': 881, 'Saco': 901, 'Belfast': 972, 'Portland': 63, 'Augusta': 303, 'Bangor': 716}
+Belfast -> {'Caribou': 583, 'Saco': 83, 'Old Town': 972, 'Portland': 555, 'Augusta': 910, 'Bangor': 531}
+Portland -> {'Caribou': 84, 'Saco': 722, 'Old Town': 63, 'Belfast': 555, 'Augusta': 847, 'Bangor': 145}
+Augusta -> {'Caribou': 320, 'Saco': 875, 'Old Town': 303, 'Belfast': 910, 'Portland': 847, 'Bangor': 670}
+Bangor -> {'Caribou': 209, 'Saco': 277, 'Old Town': 716, 'Belfast': 531, 'Portland': 145, 'Augusta': 670}
+
+Running uniform search...
+Found minimal tour after 270 nodes, with total distance 1774:
+Caribou -> Belfast -> Saco -> Bangor -> Portland -> Old Town -> Augusta -> Caribou
+
+Running A* search...
+Found minimal tour after 155 nodes, with total distance 1774:
+Caribou -> Belfast -> Saco -> Bangor -> Portland -> Old Town -> Augusta -> Caribou
+
+-------------------------------------
+
+List of road connections: 
+Bangor -> {'Augusta': 652, 'Calais': 20, 'Portland': 205, 'Westbrook': 976, 'Belfast': 737, 'Auburn': 382}
+Augusta -> {'Bangor': 652, 'Calais': 155, 'Portland': 853, 'Westbrook': 244, 'Belfast': 720, 'Auburn': 110}
+Calais -> {'Bangor': 20, 'Augusta': 155, 'Portland': 584, 'Westbrook': 706, 'Belfast': 557, 'Auburn': 255}
+Portland -> {'Bangor': 205, 'Augusta': 853, 'Calais': 584, 'Westbrook': 771, 'Belfast': 595, 'Auburn': 506}
+Westbrook -> {'Bangor': 976, 'Augusta': 244, 'Calais': 706, 'Portland': 771, 'Belfast': 761, 'Auburn': 109}
+Belfast -> {'Bangor': 737, 'Augusta': 720, 'Calais': 557, 'Portland': 595, 'Westbrook': 761, 'Auburn': 661}
+Auburn -> {'Bangor': 382, 'Augusta': 110, 'Calais': 255, 'Portland': 506, 'Westbrook': 109, 'Belfast': 661}
+
+Running uniform search...
+Found minimal tour after 428 nodes, with total distance 1955:
+Bangor -> Portland -> Belfast -> Westbrook -> Auburn -> Augusta -> Calais -> Bangor
+
+Running A* search...
+Found minimal tour after 211 nodes, with total distance 1955:
+Bangor -> Portland -> Belfast -> Westbrook -> Auburn -> Augusta -> Calais -> Bangor
+
+-------------------------------------
+
+List of road connections: 
+Bath -> {'Augusta': 713, 'Calais': 334, 'Old Town': 178, 'Lewiston': 120, 'Belfast': 361, 'Westbrook': 262}
+Augusta -> {'Bath': 713, 'Calais': 364, 'Old Town': 512, 'Lewiston': 824, 'Belfast': 216, 'Westbrook': 431}
+Calais -> {'Bath': 334, 'Augusta': 364, 'Old Town': 341, 'Lewiston': 566, 'Belfast': 12, 'Westbrook': 460}
+Old Town -> {'Bath': 178, 'Augusta': 512, 'Calais': 341, 'Lewiston': 554, 'Belfast': 917, 'Westbrook': 998}
+Lewiston -> {'Bath': 120, 'Augusta': 824, 'Calais': 566, 'Old Town': 554, 'Belfast': 56, 'Westbrook': 600}
+Belfast -> {'Bath': 361, 'Augusta': 216, 'Calais': 12, 'Old Town': 917, 'Lewiston': 56, 'Westbrook': 750}
+Westbrook -> {'Bath': 262, 'Augusta': 431, 'Calais': 460, 'Old Town': 998, 'Lewiston': 600, 'Belfast': 750}
+
+Running uniform search...
+Found minimal tour after 383 nodes, with total distance 1734:
+Bath -> Westbrook -> Augusta -> Old Town -> Calais -> Belfast -> Lewiston -> Bath
+
+Running A* search...
+Found minimal tour after 205 nodes, with total distance 1734:
+Bath -> Westbrook -> Augusta -> Old Town -> Calais -> Belfast -> Lewiston -> Bath
+
+-------------------------------------
+
+List of road connections: 
+Hallowell -> {'Westbrook': 437, 'South Portland': 771, 'Bangor': 145, 'Lewiston': 565, 'Auburn': 173, 'Rockland': 2}
+Westbrook -> {'Hallowell': 437, 'South Portland': 988, 'Bangor': 664, 'Lewiston': 83, 'Auburn': 208, 'Rockland': 86}
+South Portland -> {'Hallowell': 771, 'Westbrook': 988, 'Bangor': 10, 'Lewiston': 90, 'Auburn': 544, 'Rockland': 134}
+Bangor -> {'Hallowell': 145, 'Westbrook': 664, 'South Portland': 10, 'Lewiston': 666, 'Auburn': 407, 'Rockland': 831}
+Lewiston -> {'Hallowell': 565, 'Westbrook': 83, 'South Portland': 90, 'Bangor': 666, 'Auburn': 646, 'Rockland': 130}
+Auburn -> {'Hallowell': 173, 'Westbrook': 208, 'South Portland': 544, 'Bangor': 407, 'Lewiston': 646, 'Rockland': 764}
+Rockland -> {'Hallowell': 2, 'Westbrook': 86, 'South Portland': 134, 'Bangor': 831, 'Lewiston': 130, 'Auburn': 764}
+
+Running uniform search...
+Found minimal tour after 117 nodes, with total distance 842:
+Hallowell -> Auburn -> Westbrook -> Rockland -> Lewiston -> South Portland -> Bangor -> Hallowell
+
+Running A* search...
+Found minimal tour after 70 nodes, with total distance 842:
+Hallowell -> Auburn -> Westbrook -> Rockland -> Lewiston -> South Portland -> Bangor -> Hallowell
+
+-------------------------------------
+
+List of road connections: 
+Rockland -> {'Brewer': 525, 'Belfast': 334, 'Augusta': 328, 'Caribou': 577, 'Westbrook': 890, 'Lewiston': 216}
+Brewer -> {'Rockland': 525, 'Belfast': 468, 'Augusta': 546, 'Caribou': 224, 'Westbrook': 572, 'Lewiston': 197}
+Belfast -> {'Rockland': 334, 'Brewer': 468, 'Augusta': 640, 'Caribou': 650, 'Westbrook': 62, 'Lewiston': 833}
+Augusta -> {'Rockland': 328, 'Brewer': 546, 'Belfast': 640, 'Caribou': 995, 'Westbrook': 619, 'Lewiston': 869}
+Caribou -> {'Rockland': 577, 'Brewer': 224, 'Belfast': 650, 'Augusta': 995, 'Westbrook': 539, 'Lewiston': 944}
+Westbrook -> {'Rockland': 890, 'Brewer': 572, 'Belfast': 62, 'Augusta': 619, 'Caribou': 539, 'Lewiston': 351}
+Lewiston -> {'Rockland': 216, 'Brewer': 197, 'Belfast': 833, 'Augusta': 869, 'Caribou': 944, 'Westbrook': 351}
+
+Running uniform search...
+Found minimal tour after 456 nodes, with total distance 2206:
+Rockland -> Augusta -> Belfast -> Westbrook -> Caribou -> Brewer -> Lewiston -> Rockland
+
+Running A* search...
+Found minimal tour after 222 nodes, with total distance 2206:
+Rockland -> Augusta -> Belfast -> Westbrook -> Caribou -> Brewer -> Lewiston -> Rockland
+
+-------------------------------------
+
+List of road connections: 
+Bath -> {'Hallowell': 661, 'Belfast': 247, 'Augusta': 424, 'Gardiner': 130, 'Sanford': 421, 'South Portland': 868}
+Hallowell -> {'Bath': 661, 'Belfast': 887, 'Augusta': 316, 'Gardiner': 301, 'Sanford': 890, 'South Portland': 218}
+Belfast -> {'Bath': 247, 'Hallowell': 887, 'Augusta': 224, 'Gardiner': 341, 'Sanford': 125, 'South Portland': 989}
+Augusta -> {'Bath': 424, 'Hallowell': 316, 'Belfast': 224, 'Gardiner': 195, 'Sanford': 223, 'South Portland': 501}
+Gardiner -> {'Bath': 130, 'Hallowell': 301, 'Belfast': 341, 'Augusta': 195, 'Sanford': 816, 'South Portland': 864}
+Sanford -> {'Bath': 421, 'Hallowell': 890, 'Belfast': 125, 'Augusta': 223, 'Gardiner': 816, 'South Portland': 44}
+South Portland -> {'Bath': 868, 'Hallowell': 218, 'Belfast': 989, 'Augusta': 501, 'Gardiner': 864, 'Sanford': 44}
+
+Running uniform search...
+Found minimal tour after 188 nodes, with total distance 1275:
+Bath -> Belfast -> Sanford -> South Portland -> Hallowell -> Augusta -> Gardiner -> Bath
+
+Running A* search...
+Found minimal tour after 118 nodes, with total distance 1275:
+Bath -> Belfast -> Sanford -> South Portland -> Hallowell -> Augusta -> Gardiner -> Bath
+
+-------------------------------------
+
+List of road connections: 
+Saco -> {'South Portland': 492, 'Rockland': 757, 'Ellsworth': 660, 'Gardiner': 80, 'Calais': 256, 'Presque Isle': 945}
+South Portland -> {'Saco': 492, 'Rockland': 871, 'Ellsworth': 29, 'Gardiner': 359, 'Calais': 837, 'Presque Isle': 776}
+Rockland -> {'Saco': 757, 'South Portland': 871, 'Ellsworth': 161, 'Gardiner': 837, 'Calais': 977, 'Presque Isle': 873}
+Ellsworth -> {'Saco': 660, 'South Portland': 29, 'Rockland': 161, 'Gardiner': 955, 'Calais': 982, 'Presque Isle': 828}
+Gardiner -> {'Saco': 80, 'South Portland': 359, 'Rockland': 837, 'Ellsworth': 955, 'Calais': 618, 'Presque Isle': 225}
+Calais -> {'Saco': 256, 'South Portland': 837, 'Rockland': 977, 'Ellsworth': 982, 'Gardiner': 618, 'Presque Isle': 654}
+Presque Isle -> {'Saco': 945, 'South Portland': 776, 'Rockland': 873, 'Ellsworth': 828, 'Gardiner': 225, 'Calais': 654}
+
+Running uniform search...
+Found minimal tour after 385 nodes, with total distance 2412:
+Saco -> Calais -> Presque Isle -> Rockland -> Ellsworth -> South Portland -> Gardiner -> Saco
+
+Running A* search...
+Found minimal tour after 207 nodes, with total distance 2412:
+Saco -> Calais -> Presque Isle -> Rockland -> Ellsworth -> South Portland -> Gardiner -> Saco
+
+-------------------------------------
+
+List of road connections: 
+Presque Isle -> {'Westbrook': 198, 'Eastport': 863, 'Caribou': 808, 'Augusta': 747, 'Brewer': 467, 'Lewiston': 598}
+Westbrook -> {'Presque Isle': 198, 'Eastport': 890, 'Caribou': 491, 'Augusta': 721, 'Brewer': 661, 'Lewiston': 425}
+Eastport -> {'Presque Isle': 863, 'Westbrook': 890, 'Caribou': 823, 'Augusta': 183, 'Brewer': 368, 'Lewiston': 234}
+Caribou -> {'Presque Isle': 808, 'Westbrook': 491, 'Eastport': 823, 'Augusta': 686, 'Brewer': 96, 'Lewiston': 705}
+Augusta -> {'Presque Isle': 747, 'Westbrook': 721, 'Eastport': 183, 'Caribou': 686, 'Brewer': 7, 'Lewiston': 25}
+Brewer -> {'Presque Isle': 467, 'Westbrook': 661, 'Eastport': 368, 'Caribou': 96, 'Augusta': 7, 'Lewiston': 95}
+Lewiston -> {'Presque Isle': 598, 'Westbrook': 425, 'Eastport': 234, 'Caribou': 705, 'Augusta': 25, 'Brewer': 95}
+
+Running uniform search...
+Found minimal tour after 446 nodes, with total distance 1807:
+Presque Isle -> Lewiston -> Eastport -> Augusta -> Brewer -> Caribou -> Westbrook -> Presque Isle
+
+Running A* search...
+Found minimal tour after 266 nodes, with total distance 1807:
+Presque Isle -> Lewiston -> Eastport -> Augusta -> Brewer -> Caribou -> Westbrook -> Presque Isle
+
+-------------------------------------
+
+List of road connections: 
+Rockland -> {'Saco': 933, 'Waterville': 356, 'Old Town': 564, 'Portland': 525, 'Bath': 317, 'Eastport': 30}
+Saco -> {'Rockland': 933, 'Waterville': 569, 'Old Town': 160, 'Portland': 388, 'Bath': 266, 'Eastport': 707}
+Waterville -> {'Rockland': 356, 'Saco': 569, 'Old Town': 495, 'Portland': 429, 'Bath': 890, 'Eastport': 495}
+Old Town -> {'Rockland': 564, 'Saco': 160, 'Waterville': 495, 'Portland': 168, 'Bath': 385, 'Eastport': 938}
+Portland -> {'Rockland': 525, 'Saco': 388, 'Waterville': 429, 'Old Town': 168, 'Bath': 396, 'Eastport': 583}
+Bath -> {'Rockland': 317, 'Saco': 266, 'Waterville': 890, 'Old Town': 385, 'Portland': 396, 'Eastport': 264}
+Eastport -> {'Rockland': 30, 'Saco': 707, 'Waterville': 495, 'Old Town': 938, 'Portland': 583, 'Bath': 264}
+
+Running uniform search...
+Found minimal tour after 317 nodes, with total distance 1673:
+Rockland -> Waterville -> Portland -> Old Town -> Saco -> Bath -> Eastport -> Rockland
+
+Running A* search...
+Found minimal tour after 147 nodes, with total distance 1673:
+Rockland -> Waterville -> Portland -> Old Town -> Saco -> Bath -> Eastport -> Rockland
+
+-------------------------------------
+
+List of road connections: 
+Gardiner -> {'Sanford': 589, 'Bath': 237, 'Eastport': 588, 'Old Town': 996, 'Westbrook': 964, 'Augusta': 920}
+Sanford -> {'Gardiner': 589, 'Bath': 726, 'Eastport': 804, 'Old Town': 598, 'Westbrook': 922, 'Augusta': 89}
+Bath -> {'Gardiner': 237, 'Sanford': 726, 'Eastport': 145, 'Old Town': 758, 'Westbrook': 158, 'Augusta': 864}
+Eastport -> {'Gardiner': 588, 'Sanford': 804, 'Bath': 145, 'Old Town': 134, 'Westbrook': 494, 'Augusta': 469}
+Old Town -> {'Gardiner': 996, 'Sanford': 598, 'Bath': 758, 'Eastport': 134, 'Westbrook': 339, 'Augusta': 462}
+Westbrook -> {'Gardiner': 964, 'Sanford': 922, 'Bath': 158, 'Eastport': 494, 'Old Town': 339, 'Augusta': 562}
+Augusta -> {'Gardiner': 920, 'Sanford': 89, 'Bath': 864, 'Eastport': 469, 'Old Town': 462, 'Westbrook': 562}
+
+Running uniform search...
+Found minimal tour after 359 nodes, with total distance 2015:
+Gardiner -> Sanford -> Augusta -> Eastport -> Old Town -> Westbrook -> Bath -> Gardiner
+
+Running A* search...
+Found minimal tour after 217 nodes, with total distance 2015:
+Gardiner -> Sanford -> Augusta -> Eastport -> Old Town -> Westbrook -> Bath -> Gardiner
+
+-------------------------------------
+
+List of road connections: 
+South Portland -> {'Augusta': 225, 'Old Town': 134, 'Brewer': 642, 'Gardiner': 960, 'Calais': 873, 'Rockland': 628}
+Augusta -> {'South Portland': 225, 'Old Town': 689, 'Brewer': 138, 'Gardiner': 218, 'Calais': 846, 'Rockland': 184}
+Old Town -> {'South Portland': 134, 'Augusta': 689, 'Brewer': 807, 'Gardiner': 821, 'Calais': 868, 'Rockland': 172}
+Brewer -> {'South Portland': 642, 'Augusta': 138, 'Old Town': 807, 'Gardiner': 717, 'Calais': 963, 'Rockland': 16}
+Gardiner -> {'South Portland': 960, 'Augusta': 218, 'Old Town': 821, 'Brewer': 717, 'Calais': 829, 'Rockland': 803}
+Calais -> {'South Portland': 873, 'Augusta': 846, 'Old Town': 868, 'Brewer': 963, 'Gardiner': 829, 'Rockland': 621}
+Rockland -> {'South Portland': 628, 'Augusta': 184, 'Old Town': 172, 'Brewer': 16, 'Gardiner': 803, 'Calais': 621}
+
+Running uniform search...
+Found minimal tour after 483 nodes, with total distance 2380:
+South Portland -> Calais -> Gardiner -> Augusta -> Brewer -> Rockland -> Old Town -> South Portland
+
+Running A* search...
+Found minimal tour after 254 nodes, with total distance 2380:
+South Portland -> Calais -> Gardiner -> Augusta -> Brewer -> Rockland -> Old Town -> South Portland
+
+-------------------------------------
+
+List of road connections: 
+Westbrook -> {'Gardiner': 281, 'Bangor': 244, 'Calais': 230, 'Saco': 207, 'Sanford': 514, 'Ellsworth': 173}
+Gardiner -> {'Westbrook': 281, 'Bangor': 459, 'Calais': 70, 'Saco': 323, 'Sanford': 984, 'Ellsworth': 839}
+Bangor -> {'Westbrook': 244, 'Gardiner': 459, 'Calais': 846, 'Saco': 283, 'Sanford': 734, 'Ellsworth': 445}
+Calais -> {'Westbrook': 230, 'Gardiner': 70, 'Bangor': 846, 'Saco': 813, 'Sanford': 220, 'Ellsworth': 962}
+Saco -> {'Westbrook': 207, 'Gardiner': 323, 'Bangor': 283, 'Calais': 813, 'Sanford': 923, 'Ellsworth': 519}
+Sanford -> {'Westbrook': 514, 'Gardiner': 984, 'Bangor': 734, 'Calais': 220, 'Saco': 923, 'Ellsworth': 454}
+Ellsworth -> {'Westbrook': 173, 'Gardiner': 839, 'Bangor': 445, 'Calais': 962, 'Saco': 519, 'Sanford': 454}
+
+Running uniform search...
+Found minimal tour after 283 nodes, with total distance 1767:
+Westbrook -> Bangor -> Saco -> Gardiner -> Calais -> Sanford -> Ellsworth -> Westbrook
+
+Running A* search...
+Found minimal tour after 149 nodes, with total distance 1767:
+Westbrook -> Bangor -> Saco -> Gardiner -> Calais -> Sanford -> Ellsworth -> Westbrook
+
+-------------------------------------
+
+List of road connections: 
+Biddeford -> {'Westbrook': 351, 'Bath': 840, 'Eastport': 244, 'Old Town': 508, 'Calais': 115, 'Saco': 598}
+Westbrook -> {'Biddeford': 351, 'Bath': 324, 'Eastport': 843, 'Old Town': 625, 'Calais': 838, 'Saco': 499}
+Bath -> {'Biddeford': 840, 'Westbrook': 324, 'Eastport': 282, 'Old Town': 254, 'Calais': 584, 'Saco': 237}
+Eastport -> {'Biddeford': 244, 'Westbrook': 843, 'Bath': 282, 'Old Town': 877, 'Calais': 227, 'Saco': 861}
+Old Town -> {'Biddeford': 508, 'Westbrook': 625, 'Bath': 254, 'Eastport': 877, 'Calais': 310, 'Saco': 231}
+Calais -> {'Biddeford': 115, 'Westbrook': 838, 'Bath': 584, 'Eastport': 227, 'Old Town': 310, 'Saco': 561}
+Saco -> {'Biddeford': 598, 'Westbrook': 499, 'Bath': 237, 'Eastport': 861, 'Old Town': 231, 'Calais': 561}
+
+Running uniform search...
+Found minimal tour after 440 nodes, with total distance 1924:
+Biddeford -> Westbrook -> Bath -> Saco -> Old Town -> Calais -> Eastport -> Biddeford
+
+Running A* search...
+Found minimal tour after 233 nodes, with total distance 1924:
+Biddeford -> Westbrook -> Bath -> Saco -> Old Town -> Calais -> Eastport -> Biddeford
+
+-------------------------------------
+
+List of road connections: 
+Gardiner -> {'Brewer': 611, 'Biddeford': 27, 'Saco': 283, 'South Portland': 214, 'Augusta': 799, 'Rockland': 607}
+Brewer -> {'Gardiner': 611, 'Biddeford': 277, 'Saco': 800, 'South Portland': 977, 'Augusta': 296, 'Rockland': 394}
+Biddeford -> {'Gardiner': 27, 'Brewer': 277, 'Saco': 889, 'South Portland': 358, 'Augusta': 732, 'Rockland': 988}
+Saco -> {'Gardiner': 283, 'Brewer': 800, 'Biddeford': 889, 'South Portland': 15, 'Augusta': 70, 'Rockland': 271}
+South Portland -> {'Gardiner': 214, 'Brewer': 977, 'Biddeford': 358, 'Saco': 15, 'Augusta': 323, 'Rockland': 985}
+Augusta -> {'Gardiner': 799, 'Brewer': 296, 'Biddeford': 732, 'Saco': 70, 'South Portland': 323, 'Rockland': 904}
+Rockland -> {'Gardiner': 607, 'Brewer': 394, 'Biddeford': 988, 'Saco': 271, 'South Portland': 985, 'Augusta': 904}
+
+Running uniform search...
+Found minimal tour after 222 nodes, with total distance 1576:
+Gardiner -> South Portland -> Augusta -> Saco -> Rockland -> Brewer -> Biddeford -> Gardiner
+
+Running A* search...
+Found minimal tour after 122 nodes, with total distance 1576:
+Gardiner -> South Portland -> Augusta -> Saco -> Rockland -> Brewer -> Biddeford -> Gardiner
+
+-------------------------------------
+
+List of road connections: 
+Waterville -> {'Belfast': 883, 'Gardiner': 954, 'Bangor': 893, 'Portland': 190, 'Old Town': 589, 'South Portland': 918}
+Belfast -> {'Waterville': 883, 'Gardiner': 942, 'Bangor': 603, 'Portland': 724, 'Old Town': 208, 'South Portland': 972}
+Gardiner -> {'Waterville': 954, 'Belfast': 942, 'Bangor': 793, 'Portland': 145, 'Old Town': 176, 'South Portland': 108}
+Bangor -> {'Waterville': 893, 'Belfast': 603, 'Gardiner': 793, 'Portland': 615, 'Old Town': 140, 'South Portland': 610}
+Portland -> {'Waterville': 190, 'Belfast': 724, 'Gardiner': 145, 'Bangor': 615, 'Old Town': 763, 'South Portland': 865}
+Old Town -> {'Waterville': 589, 'Belfast': 208, 'Gardiner': 176, 'Bangor': 140, 'Portland': 763, 'South Portland': 29}
+South Portland -> {'Waterville': 918, 'Belfast': 972, 'Gardiner': 108, 'Bangor': 610, 'Portland': 865, 'Old Town': 29}
+
+Running uniform search...
+Found minimal tour after 404 nodes, with total distance 2098:
+Waterville -> Belfast -> Bangor -> Old Town -> South Portland -> Gardiner -> Portland -> Waterville
+
+Running A* search...
+Found minimal tour after 240 nodes, with total distance 2098:
+Waterville -> Belfast -> Bangor -> Old Town -> South Portland -> Gardiner -> Portland -> Waterville
+
+-------------------------------------
+
+List of road connections: 
+Caribou -> {'Bath': 935, 'Bangor': 758, 'Gardiner': 818, 'Biddeford': 408, 'Portland': 50, 'Waterville': 612}
+Bath -> {'Caribou': 935, 'Bangor': 344, 'Gardiner': 332, 'Biddeford': 750, 'Portland': 218, 'Waterville': 396}
+Bangor -> {'Caribou': 758, 'Bath': 344, 'Gardiner': 393, 'Biddeford': 48, 'Portland': 413, 'Waterville': 709}
+Gardiner -> {'Caribou': 818, 'Bath': 332, 'Bangor': 393, 'Biddeford': 77, 'Portland': 944, 'Waterville': 534}
+Biddeford -> {'Caribou': 408, 'Bath': 750, 'Bangor': 48, 'Gardiner': 77, 'Portland': 692, 'Waterville': 244}
+Portland -> {'Caribou': 50, 'Bath': 218, 'Bangor': 413, 'Gardiner': 944, 'Biddeford': 692, 'Waterville': 877}
+Waterville -> {'Caribou': 612, 'Bath': 396, 'Bangor': 709, 'Gardiner': 534, 'Biddeford': 244, 'Portland': 877}
+
+Running uniform search...
+Found minimal tour after 435 nodes, with total distance 1883:
+Caribou -> Waterville -> Gardiner -> Biddeford -> Bangor -> Bath -> Portland -> Caribou
+
+Running A* search...
+Found minimal tour after 261 nodes, with total distance 1883:
+Caribou -> Waterville -> Gardiner -> Biddeford -> Bangor -> Bath -> Portland -> Caribou
+
+-------------------------------------
+
+List of road connections: 
+South Portland -> {'Bangor': 710, 'Portland': 412, 'Gardiner': 224, 'Lewiston': 907, 'Belfast': 657, 'Hallowell': 401}
+Bangor -> {'South Portland': 710, 'Portland': 347, 'Gardiner': 931, 'Lewiston': 245, 'Belfast': 121, 'Hallowell': 12}
+Portland -> {'South Portland': 412, 'Bangor': 347, 'Gardiner': 551, 'Lewiston': 287, 'Belfast': 85, 'Hallowell': 138}
+Gardiner -> {'South Portland': 224, 'Bangor': 931, 'Portland': 551, 'Lewiston': 353, 'Belfast': 230, 'Hallowell': 664}
+Lewiston -> {'South Portland': 907, 'Bangor': 245, 'Portland': 287, 'Gardiner': 353, 'Belfast': 288, 'Hallowell': 9}
+Belfast -> {'South Portland': 657, 'Bangor': 121, 'Portland': 85, 'Gardiner': 230, 'Lewiston': 288, 'Hallowell': 389}
+Hallowell -> {'South Portland': 401, 'Bangor': 12, 'Portland': 138, 'Gardiner': 664, 'Lewiston': 9, 'Belfast': 389}
+
+Running uniform search...
+Found minimal tour after 345 nodes, with total distance 1216:
+South Portland -> Portland -> Belfast -> Bangor -> Hallowell -> Lewiston -> Gardiner -> South Portland
+
+Running A* search...
+Found minimal tour after 222 nodes, with total distance 1216:
+South Portland -> Portland -> Belfast -> Bangor -> Hallowell -> Lewiston -> Gardiner -> South Portland
+
+-------------------------------------
+
+List of road connections: 
+Westbrook -> {'Auburn': 342, 'Caribou': 945, 'Saco': 217, 'Calais': 823, 'Hallowell': 209, 'Presque Isle': 827}
+Auburn -> {'Westbrook': 342, 'Caribou': 649, 'Saco': 732, 'Calais': 490, 'Hallowell': 429, 'Presque Isle': 846}
+Caribou -> {'Westbrook': 945, 'Auburn': 649, 'Saco': 125, 'Calais': 631, 'Hallowell': 637, 'Presque Isle': 858}
+Saco -> {'Westbrook': 217, 'Auburn': 732, 'Caribou': 125, 'Calais': 230, 'Hallowell': 459, 'Presque Isle': 4}
+Calais -> {'Westbrook': 823, 'Auburn': 490, 'Caribou': 631, 'Saco': 230, 'Hallowell': 412, 'Presque Isle': 894}
+Hallowell -> {'Westbrook': 209, 'Auburn': 429, 'Caribou': 637, 'Saco': 459, 'Calais': 412, 'Presque Isle': 509}
+Presque Isle -> {'Westbrook': 827, 'Auburn': 846, 'Caribou': 858, 'Saco': 4, 'Calais': 894, 'Hallowell': 509}
+
+Running uniform search...
+Found minimal tour after 581 nodes, with total distance 2310:
+Westbrook -> Auburn -> Calais -> Caribou -> Saco -> Presque Isle -> Hallowell -> Westbrook
+
+Running A* search...
+Found minimal tour after 310 nodes, with total distance 2310:
+Westbrook -> Auburn -> Calais -> Caribou -> Saco -> Presque Isle -> Hallowell -> Westbrook
+
+-------------------------------------
+
+List of road connections: 
+Rockland -> {'Lewiston': 412, 'Portland': 232, 'Caribou': 821, 'Saco': 80, 'South Portland': 622, 'Westbrook': 152}
+Lewiston -> {'Rockland': 412, 'Portland': 175, 'Caribou': 689, 'Saco': 424, 'South Portland': 140, 'Westbrook': 803}
+Portland -> {'Rockland': 232, 'Lewiston': 175, 'Caribou': 368, 'Saco': 964, 'South Portland': 848, 'Westbrook': 498}
+Caribou -> {'Rockland': 821, 'Lewiston': 689, 'Portland': 368, 'Saco': 53, 'South Portland': 185, 'Westbrook': 310}
+Saco -> {'Rockland': 80, 'Lewiston': 424, 'Portland': 964, 'Caribou': 53, 'South Portland': 609, 'Westbrook': 138}
+South Portland -> {'Rockland': 622, 'Lewiston': 140, 'Portland': 848, 'Caribou': 185, 'Saco': 609, 'Westbrook': 534}
+Westbrook -> {'Rockland': 152, 'Lewiston': 803, 'Portland': 498, 'Caribou': 310, 'Saco': 138, 'South Portland': 534}
+
+Running uniform search...
+Found minimal tour after 122 nodes, with total distance 1075:
+Rockland -> Portland -> Lewiston -> South Portland -> Caribou -> Saco -> Westbrook -> Rockland
+
+Running A* search...
+Found minimal tour after 75 nodes, with total distance 1075:
+Rockland -> Portland -> Lewiston -> South Portland -> Caribou -> Saco -> Westbrook -> Rockland
+
+-------------------------------------
+
+List of road connections: 
+Rockland -> {'South Portland': 389, 'Caribou': 134, 'Bath': 751, 'Biddeford': 92, 'Sanford': 889, 'Ellsworth': 384}
+South Portland -> {'Rockland': 389, 'Caribou': 803, 'Bath': 171, 'Biddeford': 23, 'Sanford': 806, 'Ellsworth': 57}
+Caribou -> {'Rockland': 134, 'South Portland': 803, 'Bath': 847, 'Biddeford': 195, 'Sanford': 609, 'Ellsworth': 36}
+Bath -> {'Rockland': 751, 'South Portland': 171, 'Caribou': 847, 'Biddeford': 141, 'Sanford': 358, 'Ellsworth': 94}
+Biddeford -> {'Rockland': 92, 'South Portland': 23, 'Caribou': 195, 'Bath': 141, 'Sanford': 877, 'Ellsworth': 184}
+Sanford -> {'Rockland': 889, 'South Portland': 806, 'Caribou': 609, 'Bath': 358, 'Biddeford': 877, 'Ellsworth': 672}
+Ellsworth -> {'Rockland': 384, 'South Portland': 57, 'Caribou': 36, 'Bath': 94, 'Biddeford': 184, 'Sanford': 672}
+
+Running uniform search...
+Found minimal tour after 344 nodes, with total distance 1367:
+Rockland -> Caribou -> Sanford -> Bath -> Ellsworth -> South Portland -> Biddeford -> Rockland
+
+Running A* search...
+Found minimal tour after 207 nodes, with total distance 1367:
+Rockland -> Caribou -> Sanford -> Bath -> Ellsworth -> South Portland -> Biddeford -> Rockland
+
+-------------------------------------
+
+List of road connections: 
+Brewer -> {'Westbrook': 467, 'Ellsworth': 2, 'Portland': 550, 'Old Town': 796, 'Auburn': 851, 'South Portland': 669}
+Westbrook -> {'Brewer': 467, 'Ellsworth': 965, 'Portland': 149, 'Old Town': 127, 'Auburn': 709, 'South Portland': 267}
+Ellsworth -> {'Brewer': 2, 'Westbrook': 965, 'Portland': 362, 'Old Town': 169, 'Auburn': 355, 'South Portland': 442}
+Portland -> {'Brewer': 550, 'Westbrook': 149, 'Ellsworth': 362, 'Old Town': 58, 'Auburn': 824, 'South Portland': 245}
+Old Town -> {'Brewer': 796, 'Westbrook': 127, 'Ellsworth': 169, 'Portland': 58, 'Auburn': 925, 'South Portland': 936}
+Auburn -> {'Brewer': 851, 'Westbrook': 709, 'Ellsworth': 355, 'Portland': 824, 'Old Town': 925, 'South Portland': 72}
+South Portland -> {'Brewer': 669, 'Westbrook': 267, 'Ellsworth': 442, 'Portland': 245, 'Old Town': 936, 'Auburn': 72}
+
+Running uniform search...
+Found minimal tour after 190 nodes, with total distance 1326:
+Brewer -> Westbrook -> Old Town -> Portland -> South Portland -> Auburn -> Ellsworth -> Brewer
+
+Running A* search...
+Found minimal tour after 123 nodes, with total distance 1326:
+Brewer -> Westbrook -> Old Town -> Portland -> South Portland -> Auburn -> Ellsworth -> Brewer
+
+-------------------------------------
+
+List of road connections: 
+Rockland -> {'Eastport': 22, 'Bangor': 505, 'Calais': 837, 'Saco': 140, 'Old Town': 267, 'South Portland': 339}
+Eastport -> {'Rockland': 22, 'Bangor': 861, 'Calais': 926, 'Saco': 89, 'Old Town': 460, 'South Portland': 678}
+Bangor -> {'Rockland': 505, 'Eastport': 861, 'Calais': 605, 'Saco': 183, 'Old Town': 581, 'South Portland': 982}
+Calais -> {'Rockland': 837, 'Eastport': 926, 'Bangor': 605, 'Saco': 111, 'Old Town': 170, 'South Portland': 945}
+Saco -> {'Rockland': 140, 'Eastport': 89, 'Bangor': 183, 'Calais': 111, 'Old Town': 174, 'South Portland': 936}
+Old Town -> {'Rockland': 267, 'Eastport': 460, 'Bangor': 581, 'Calais': 170, 'Saco': 174, 'South Portland': 83}
+South Portland -> {'Rockland': 339, 'Eastport': 678, 'Bangor': 982, 'Calais': 945, 'Saco': 936, 'Old Town': 83}
+
+Running uniform search...
+Found minimal tour after 263 nodes, with total distance 1491:
+Rockland -> South Portland -> Old Town -> Calais -> Bangor -> Saco -> Eastport -> Rockland
+
+Running A* search...
+Found minimal tour after 133 nodes, with total distance 1491:
+Rockland -> South Portland -> Old Town -> Calais -> Bangor -> Saco -> Eastport -> Rockland
+
+-------------------------------------
+
+List of road connections: 
+Westbrook -> {'Waterville': 307, 'Lewiston': 44, 'Rockland': 731, 'Saco': 574, 'Presque Isle': 494, 'Brewer': 982}
+Waterville -> {'Westbrook': 307, 'Lewiston': 62, 'Rockland': 166, 'Saco': 955, 'Presque Isle': 613, 'Brewer': 44}
+Lewiston -> {'Westbrook': 44, 'Waterville': 62, 'Rockland': 820, 'Saco': 595, 'Presque Isle': 90, 'Brewer': 42}
+Rockland -> {'Westbrook': 731, 'Waterville': 166, 'Lewiston': 820, 'Saco': 416, 'Presque Isle': 767, 'Brewer': 442}
+Saco -> {'Westbrook': 574, 'Waterville': 955, 'Lewiston': 595, 'Rockland': 416, 'Presque Isle': 674, 'Brewer': 710}
+Presque Isle -> {'Westbrook': 494, 'Waterville': 613, 'Lewiston': 90, 'Rockland': 767, 'Saco': 674, 'Brewer': 286}
+Brewer -> {'Westbrook': 982, 'Waterville': 44, 'Lewiston': 42, 'Rockland': 442, 'Saco': 710, 'Presque Isle': 286}
+
+Running uniform search...
+Found minimal tour after 344 nodes, with total distance 1620:
+Westbrook -> Saco -> Rockland -> Waterville -> Brewer -> Presque Isle -> Lewiston -> Westbrook
+
+Running A* search...
+Found minimal tour after 201 nodes, with total distance 1620:
+Westbrook -> Saco -> Rockland -> Waterville -> Brewer -> Presque Isle -> Lewiston -> Westbrook
+
+-------------------------------------
+
+List of road connections: 
+Gardiner -> {'Sanford': 70, 'Belfast': 160, 'Rockland': 454, 'Lewiston': 721, 'Augusta': 91, 'Auburn': 352}
+Sanford -> {'Gardiner': 70, 'Belfast': 691, 'Rockland': 707, 'Lewiston': 926, 'Augusta': 745, 'Auburn': 950}
+Belfast -> {'Gardiner': 160, 'Sanford': 691, 'Rockland': 311, 'Lewiston': 645, 'Augusta': 349, 'Auburn': 377}
+Rockland -> {'Gardiner': 454, 'Sanford': 707, 'Belfast': 311, 'Lewiston': 514, 'Augusta': 643, 'Auburn': 535}
+Lewiston -> {'Gardiner': 721, 'Sanford': 926, 'Belfast': 645, 'Rockland': 514, 'Augusta': 646, 'Auburn': 561}
+Augusta -> {'Gardiner': 91, 'Sanford': 745, 'Belfast': 349, 'Rockland': 643, 'Lewiston': 646, 'Auburn': 121}
+Auburn -> {'Gardiner': 352, 'Sanford': 950, 'Belfast': 377, 'Rockland': 535, 'Lewiston': 561, 'Augusta': 121}
+
+Running uniform search...
+Found minimal tour after 649 nodes, with total distance 2359:
+Gardiner -> Augusta -> Auburn -> Lewiston -> Rockland -> Belfast -> Sanford -> Gardiner
+
+Running A* search...
+Found minimal tour after 312 nodes, with total distance 2359:
+Gardiner -> Augusta -> Auburn -> Lewiston -> Rockland -> Belfast -> Sanford -> Gardiner
+
+-------------------------------------
+
+List of road connections: 
+Eastport -> {'Bangor': 335, 'South Portland': 541, 'Rockland': 302, 'Ellsworth': 789, 'Calais': 386, 'Presque Isle': 85}
+Bangor -> {'Eastport': 335, 'South Portland': 992, 'Rockland': 167, 'Ellsworth': 36, 'Calais': 884, 'Presque Isle': 525}
+South Portland -> {'Eastport': 541, 'Bangor': 992, 'Rockland': 326, 'Ellsworth': 324, 'Calais': 379, 'Presque Isle': 501}
+Rockland -> {'Eastport': 302, 'Bangor': 167, 'South Portland': 326, 'Ellsworth': 844, 'Calais': 480, 'Presque Isle': 214}
+Ellsworth -> {'Eastport': 789, 'Bangor': 36, 'South Portland': 324, 'Rockland': 844, 'Calais': 325, 'Presque Isle': 852}
+Calais -> {'Eastport': 386, 'Bangor': 884, 'South Portland': 379, 'Rockland': 480, 'Ellsworth': 325, 'Presque Isle': 773}
+Presque Isle -> {'Eastport': 85, 'Bangor': 525, 'South Portland': 501, 'Rockland': 214, 'Ellsworth': 852, 'Calais': 773}
+
+Running uniform search...
+Found minimal tour after 256 nodes, with total distance 1591:
+Eastport -> Calais -> South Portland -> Ellsworth -> Bangor -> Rockland -> Presque Isle -> Eastport
+
+Running A* search...
+Found minimal tour after 137 nodes, with total distance 1591:
+Eastport -> Calais -> South Portland -> Ellsworth -> Bangor -> Rockland -> Presque Isle -> Eastport
+
+-------------------------------------
+
+List of road connections: 
+Augusta -> {'South Portland': 923, 'Waterville': 681, 'Rockland': 573, 'Saco': 913, 'Portland': 765, 'Westbrook': 951}
+South Portland -> {'Augusta': 923, 'Waterville': 201, 'Rockland': 631, 'Saco': 404, 'Portland': 863, 'Westbrook': 349}
+Waterville -> {'Augusta': 681, 'South Portland': 201, 'Rockland': 415, 'Saco': 604, 'Portland': 514, 'Westbrook': 662}
+Rockland -> {'Augusta': 573, 'South Portland': 631, 'Waterville': 415, 'Saco': 163, 'Portland': 266, 'Westbrook': 156}
+Saco -> {'Augusta': 913, 'South Portland': 404, 'Waterville': 604, 'Rockland': 163, 'Portland': 996, 'Westbrook': 675}
+Portland -> {'Augusta': 765, 'South Portland': 863, 'Waterville': 514, 'Rockland': 266, 'Saco': 996, 'Westbrook': 945}
+Westbrook -> {'Augusta': 951, 'South Portland': 349, 'Waterville': 662, 'Rockland': 156, 'Saco': 675, 'Portland': 945}
+
+Running uniform search...
+Found minimal tour after 1105 nodes, with total distance 3061:
+Augusta -> Saco -> Rockland -> Westbrook -> South Portland -> Waterville -> Portland -> Augusta
+
+Running A* search...
+Found minimal tour after 755 nodes, with total distance 3061:
+Augusta -> Saco -> Rockland -> Westbrook -> South Portland -> Waterville -> Portland -> Augusta
+
+-------------------------------------
+
+List of road connections: 
+Westbrook -> {'Old Town': 315, 'Belfast': 374, 'Brewer': 716, 'Calais': 596, 'Bangor': 906, 'Augusta': 551}
+Old Town -> {'Westbrook': 315, 'Belfast': 470, 'Brewer': 667, 'Calais': 20, 'Bangor': 98, 'Augusta': 945}
+Belfast -> {'Westbrook': 374, 'Old Town': 470, 'Brewer': 498, 'Calais': 370, 'Bangor': 396, 'Augusta': 160}
+Brewer -> {'Westbrook': 716, 'Old Town': 667, 'Belfast': 498, 'Calais': 936, 'Bangor': 761, 'Augusta': 986}
+Calais -> {'Westbrook': 596, 'Old Town': 20, 'Belfast': 370, 'Brewer': 936, 'Bangor': 609, 'Augusta': 959}
+Bangor -> {'Westbrook': 906, 'Old Town': 98, 'Belfast': 396, 'Brewer': 761, 'Calais': 609, 'Augusta': 403}
+Augusta -> {'Westbrook': 551, 'Old Town': 945, 'Belfast': 160, 'Brewer': 986, 'Calais': 959, 'Bangor': 403}
+
+Running uniform search...
+Found minimal tour after 663 nodes, with total distance 2491:
+Westbrook -> Brewer -> Belfast -> Augusta -> Bangor -> Old Town -> Calais -> Westbrook
+
+Running A* search...
+Found minimal tour after 381 nodes, with total distance 2491:
+Westbrook -> Brewer -> Belfast -> Augusta -> Bangor -> Old Town -> Calais -> Westbrook
+
+-------------------------------------
+
+List of road connections: 
+Old Town -> {'Calais': 123, 'Presque Isle': 581, 'Brewer': 622, 'Sanford': 317, 'Waterville': 740, 'South Portland': 497}
+Calais -> {'Old Town': 123, 'Presque Isle': 954, 'Brewer': 794, 'Sanford': 635, 'Waterville': 629, 'South Portland': 48}
+Presque Isle -> {'Old Town': 581, 'Calais': 954, 'Brewer': 548, 'Sanford': 35, 'Waterville': 380, 'South Portland': 18}
+Brewer -> {'Old Town': 622, 'Calais': 794, 'Presque Isle': 548, 'Sanford': 983, 'Waterville': 472, 'South Portland': 739}
+Sanford -> {'Old Town': 317, 'Calais': 635, 'Presque Isle': 35, 'Brewer': 983, 'Waterville': 930, 'South Portland': 887}
+Waterville -> {'Old Town': 740, 'Calais': 629, 'Presque Isle': 380, 'Brewer': 472, 'Sanford': 930, 'South Portland': 203}
+South Portland -> {'Old Town': 497, 'Calais': 48, 'Presque Isle': 18, 'Brewer': 739, 'Sanford': 887, 'Waterville': 203}
+
+Running uniform search...
+Found minimal tour after 255 nodes, with total distance 1746:
+Old Town -> Sanford -> Presque Isle -> Brewer -> Waterville -> South Portland -> Calais -> Old Town
+
+Running A* search...
+Found minimal tour after 136 nodes, with total distance 1746:
+Old Town -> Sanford -> Presque Isle -> Brewer -> Waterville -> South Portland -> Calais -> Old Town
+
+-------------------------------------
+
+List of road connections: 
+Gardiner -> {'Belfast': 154, 'Westbrook': 29, 'South Portland': 119, 'Portland': 57, 'Caribou': 42, 'Lewiston': 648}
+Belfast -> {'Gardiner': 154, 'Westbrook': 326, 'South Portland': 645, 'Portland': 46, 'Caribou': 851, 'Lewiston': 983}
+Westbrook -> {'Gardiner': 29, 'Belfast': 326, 'South Portland': 368, 'Portland': 204, 'Caribou': 52, 'Lewiston': 707}
+South Portland -> {'Gardiner': 119, 'Belfast': 645, 'Westbrook': 368, 'Portland': 237, 'Caribou': 805, 'Lewiston': 868}
+Portland -> {'Gardiner': 57, 'Belfast': 46, 'Westbrook': 204, 'South Portland': 237, 'Caribou': 832, 'Lewiston': 911}
+Caribou -> {'Gardiner': 42, 'Belfast': 851, 'Westbrook': 52, 'South Portland': 805, 'Portland': 832, 'Lewiston': 37}
+Lewiston -> {'Gardiner': 648, 'Belfast': 983, 'Westbrook': 707, 'South Portland': 868, 'Portland': 911, 'Caribou': 37}
+
+Running uniform search...
+Found minimal tour after 313 nodes, with total distance 1423:
+Gardiner -> Belfast -> Portland -> South Portland -> Lewiston -> Caribou -> Westbrook -> Gardiner
+
+Running A* search...
+Found minimal tour after 188 nodes, with total distance 1423:
+Gardiner -> Belfast -> Portland -> South Portland -> Lewiston -> Caribou -> Westbrook -> Gardiner
+
+-------------------------------------
+
+List of road connections: 
+Saco -> {'Augusta': 278, 'Lewiston': 774, 'Waterville': 362, 'Eastport': 519, 'Presque Isle': 638, 'Westbrook': 893}
+Augusta -> {'Saco': 278, 'Lewiston': 331, 'Waterville': 716, 'Eastport': 404, 'Presque Isle': 62, 'Westbrook': 572}
+Lewiston -> {'Saco': 774, 'Augusta': 331, 'Waterville': 808, 'Eastport': 619, 'Presque Isle': 408, 'Westbrook': 156}
+Waterville -> {'Saco': 362, 'Augusta': 716, 'Lewiston': 808, 'Eastport': 347, 'Presque Isle': 626, 'Westbrook': 401}
+Eastport -> {'Saco': 519, 'Augusta': 404, 'Lewiston': 619, 'Waterville': 347, 'Presque Isle': 403, 'Westbrook': 352}
+Presque Isle -> {'Saco': 638, 'Augusta': 62, 'Lewiston': 408, 'Waterville': 626, 'Eastport': 403, 'Westbrook': 802}
+Westbrook -> {'Saco': 893, 'Augusta': 572, 'Lewiston': 156, 'Waterville': 401, 'Eastport': 352, 'Presque Isle': 802}
+
+Running uniform search...
+Found minimal tour after 444 nodes, with total distance 1965:
+Saco -> Waterville -> Eastport -> Westbrook -> Lewiston -> Presque Isle -> Augusta -> Saco
+
+Running A* search...
+Found minimal tour after 240 nodes, with total distance 1965:
+Saco -> Waterville -> Eastport -> Westbrook -> Lewiston -> Presque Isle -> Augusta -> Saco
+
+-------------------------------------
+
+List of road connections: 
+Biddeford -> {'Lewiston': 263, 'Ellsworth': 808, 'Eastport': 201, 'Bangor': 908, 'Rockland': 721, 'Old Town': 859}
+Lewiston -> {'Biddeford': 263, 'Ellsworth': 253, 'Eastport': 811, 'Bangor': 841, 'Rockland': 574, 'Old Town': 278}
+Ellsworth -> {'Biddeford': 808, 'Lewiston': 253, 'Eastport': 604, 'Bangor': 772, 'Rockland': 51, 'Old Town': 343}
+Eastport -> {'Biddeford': 201, 'Lewiston': 811, 'Ellsworth': 604, 'Bangor': 390, 'Rockland': 341, 'Old Town': 814}
+Bangor -> {'Biddeford': 908, 'Lewiston': 841, 'Ellsworth': 772, 'Eastport': 390, 'Rockland': 330, 'Old Town': 906}
+Rockland -> {'Biddeford': 721, 'Lewiston': 574, 'Ellsworth': 51, 'Eastport': 341, 'Bangor': 330, 'Old Town': 639}
+Old Town -> {'Biddeford': 859, 'Lewiston': 278, 'Ellsworth': 343, 'Eastport': 814, 'Bangor': 906, 'Rockland': 639}
+
+Running uniform search...
+Found minimal tour after 238 nodes, with total distance 1856:
+Biddeford -> Lewiston -> Old Town -> Ellsworth -> Rockland -> Bangor -> Eastport -> Biddeford
+
+Running A* search...
+Found minimal tour after 118 nodes, with total distance 1856:
+Biddeford -> Lewiston -> Old Town -> Ellsworth -> Rockland -> Bangor -> Eastport -> Biddeford
+
+-------------------------------------
+
+List of road connections: 
+Brewer -> {'Bangor': 505, 'Gardiner': 374, 'Portland': 937, 'Belfast': 298, 'Biddeford': 497, 'Auburn': 828}
+Bangor -> {'Brewer': 505, 'Gardiner': 413, 'Portland': 697, 'Belfast': 368, 'Biddeford': 638, 'Auburn': 749}
+Gardiner -> {'Brewer': 374, 'Bangor': 413, 'Portland': 520, 'Belfast': 958, 'Biddeford': 858, 'Auburn': 427}
+Portland -> {'Brewer': 937, 'Bangor': 697, 'Gardiner': 520, 'Belfast': 658, 'Biddeford': 939, 'Auburn': 677}
+Belfast -> {'Brewer': 298, 'Bangor': 368, 'Gardiner': 958, 'Portland': 658, 'Biddeford': 291, 'Auburn': 387}
+Biddeford -> {'Brewer': 497, 'Bangor': 638, 'Gardiner': 858, 'Portland': 939, 'Belfast': 291, 'Auburn': 422}
+Auburn -> {'Brewer': 828, 'Bangor': 749, 'Gardiner': 427, 'Portland': 677, 'Belfast': 387, 'Biddeford': 422}
+
+Running uniform search...
+Found minimal tour after 1085 nodes, with total distance 3126:
+Brewer -> Bangor -> Gardiner -> Portland -> Auburn -> Biddeford -> Belfast -> Brewer
+
+Running A* search...
+Found minimal tour after 684 nodes, with total distance 3126:
+Brewer -> Bangor -> Gardiner -> Portland -> Auburn -> Biddeford -> Belfast -> Brewer
+
+-------------------------------------
+
+List of road connections: 
+Old Town -> {'Augusta': 788, 'Auburn': 187, 'Rockland': 165, 'Waterville': 667, 'Ellsworth': 173, 'Biddeford': 517}
+Augusta -> {'Old Town': 788, 'Auburn': 141, 'Rockland': 974, 'Waterville': 638, 'Ellsworth': 352, 'Biddeford': 385}
+Auburn -> {'Old Town': 187, 'Augusta': 141, 'Rockland': 852, 'Waterville': 781, 'Ellsworth': 928, 'Biddeford': 519}
+Rockland -> {'Old Town': 165, 'Augusta': 974, 'Auburn': 852, 'Waterville': 309, 'Ellsworth': 409, 'Biddeford': 940}
+Waterville -> {'Old Town': 667, 'Augusta': 638, 'Auburn': 781, 'Rockland': 309, 'Ellsworth': 467, 'Biddeford': 840}
+Ellsworth -> {'Old Town': 173, 'Augusta': 352, 'Auburn': 928, 'Rockland': 409, 'Waterville': 467, 'Biddeford': 968}
+Biddeford -> {'Old Town': 517, 'Augusta': 385, 'Auburn': 519, 'Rockland': 940, 'Waterville': 840, 'Ellsworth': 968}
+
+Running uniform search...
+Found minimal tour after 480 nodes, with total distance 2384:
+Old Town -> Auburn -> Biddeford -> Augusta -> Ellsworth -> Waterville -> Rockland -> Old Town
+
+Running A* search...
+Found minimal tour after 247 nodes, with total distance 2384:
+Old Town -> Auburn -> Biddeford -> Augusta -> Ellsworth -> Waterville -> Rockland -> Old Town
+
+-------------------------------------
+
+List of road connections: 
+South Portland -> {'Lewiston': 368, 'Auburn': 553, 'Belfast': 148, 'Gardiner': 694, 'Portland': 145, 'Old Town': 655}
+Lewiston -> {'South Portland': 368, 'Auburn': 626, 'Belfast': 194, 'Gardiner': 914, 'Portland': 231, 'Old Town': 659}
+Auburn -> {'South Portland': 553, 'Lewiston': 626, 'Belfast': 238, 'Gardiner': 185, 'Portland': 525, 'Old Town': 644}
+Belfast -> {'South Portland': 148, 'Lewiston': 194, 'Auburn': 238, 'Gardiner': 122, 'Portland': 966, 'Old Town': 17}
+Gardiner -> {'South Portland': 694, 'Lewiston': 914, 'Auburn': 185, 'Belfast': 122, 'Portland': 564, 'Old Town': 260}
+Portland -> {'South Portland': 145, 'Lewiston': 231, 'Auburn': 525, 'Belfast': 966, 'Gardiner': 564, 'Old Town': 292}
+Old Town -> {'South Portland': 655, 'Lewiston': 659, 'Auburn': 644, 'Belfast': 17, 'Gardiner': 260, 'Portland': 292}
+
+Running uniform search...
+Found minimal tour after 431 nodes, with total distance 1585:
+South Portland -> Auburn -> Gardiner -> Old Town -> Belfast -> Lewiston -> Portland -> South Portland
+
+Running A* search...
+Found minimal tour after 258 nodes, with total distance 1585:
+South Portland -> Auburn -> Gardiner -> Old Town -> Belfast -> Lewiston -> Portland -> South Portland
+
+-------------------------------------
+
+List of road connections: 
+Lewiston -> {'Portland': 936, 'Eastport': 964, 'Old Town': 531, 'Calais': 687, 'Bath': 314, 'Sanford': 834}
+Portland -> {'Lewiston': 936, 'Eastport': 591, 'Old Town': 672, 'Calais': 781, 'Bath': 800, 'Sanford': 205}
+Eastport -> {'Lewiston': 964, 'Portland': 591, 'Old Town': 548, 'Calais': 278, 'Bath': 788, 'Sanford': 942}
+Old Town -> {'Lewiston': 531, 'Portland': 672, 'Eastport': 548, 'Calais': 908, 'Bath': 437, 'Sanford': 990}
+Calais -> {'Lewiston': 687, 'Portland': 781, 'Eastport': 278, 'Old Town': 908, 'Bath': 266, 'Sanford': 843}
+Bath -> {'Lewiston': 314, 'Portland': 800, 'Eastport': 788, 'Old Town': 437, 'Calais': 266, 'Sanford': 344}
+Sanford -> {'Lewiston': 834, 'Portland': 205, 'Eastport': 942, 'Old Town': 990, 'Calais': 843, 'Bath': 344}
+
+Running uniform search...
+Found minimal tour after 757 nodes, with total distance 3001:
+Lewiston -> Old Town -> Eastport -> Calais -> Portland -> Sanford -> Bath -> Lewiston
+
+Running A* search...
+Found minimal tour after 445 nodes, with total distance 3001:
+Lewiston -> Old Town -> Eastport -> Calais -> Portland -> Sanford -> Bath -> Lewiston
+
+-------------------------------------
+
+List of road connections: 
+Bath -> {'Bangor': 233, 'South Portland': 140, 'Ellsworth': 275, 'Gardiner': 235, 'Portland': 385, 'Waterville': 351}
+Bangor -> {'Bath': 233, 'South Portland': 734, 'Ellsworth': 780, 'Gardiner': 825, 'Portland': 418, 'Waterville': 169}
+South Portland -> {'Bath': 140, 'Bangor': 734, 'Ellsworth': 446, 'Gardiner': 291, 'Portland': 437, 'Waterville': 535}
+Ellsworth -> {'Bath': 275, 'Bangor': 780, 'South Portland': 446, 'Gardiner': 62, 'Portland': 102, 'Waterville': 74}
+Gardiner -> {'Bath': 235, 'Bangor': 825, 'South Portland': 291, 'Ellsworth': 62, 'Portland': 861, 'Waterville': 807}
+Portland -> {'Bath': 385, 'Bangor': 418, 'South Portland': 437, 'Ellsworth': 102, 'Gardiner': 861, 'Waterville': 715}
+Waterville -> {'Bath': 351, 'Bangor': 169, 'South Portland': 535, 'Ellsworth': 74, 'Gardiner': 807, 'Portland': 715}
+
+Running uniform search...
+Found minimal tour after 355 nodes, with total distance 1533:
+Bath -> Waterville -> Bangor -> Portland -> Ellsworth -> Gardiner -> South Portland -> Bath
+
+Running A* search...
+Found minimal tour after 204 nodes, with total distance 1533:
+Bath -> Waterville -> Bangor -> Portland -> Ellsworth -> Gardiner -> South Portland -> Bath
+
+-------------------------------------
+
+List of road connections: 
+Lewiston -> {'Eastport': 889, 'Bangor': 723, 'Rockland': 236, 'Belfast': 252, 'Hallowell': 702, 'Saco': 253}
+Eastport -> {'Lewiston': 889, 'Bangor': 658, 'Rockland': 44, 'Belfast': 790, 'Hallowell': 846, 'Saco': 90}
+Bangor -> {'Lewiston': 723, 'Eastport': 658, 'Rockland': 14, 'Belfast': 283, 'Hallowell': 183, 'Saco': 309}
+Rockland -> {'Lewiston': 236, 'Eastport': 44, 'Bangor': 14, 'Belfast': 440, 'Hallowell': 574, 'Saco': 145}
+Belfast -> {'Lewiston': 252, 'Eastport': 790, 'Bangor': 283, 'Rockland': 440, 'Hallowell': 828, 'Saco': 113}
+Hallowell -> {'Lewiston': 702, 'Eastport': 846, 'Bangor': 183, 'Rockland': 574, 'Belfast': 828, 'Saco': 891}
+Saco -> {'Lewiston': 253, 'Eastport': 90, 'Bangor': 309, 'Rockland': 145, 'Belfast': 113, 'Hallowell': 891}
+
+Running uniform search...
+Found minimal tour after 289 nodes, with total distance 1398:
+Lewiston -> Hallowell -> Bangor -> Rockland -> Eastport -> Saco -> Belfast -> Lewiston
+
+Running A* search...
+Found minimal tour after 162 nodes, with total distance 1398:
+Lewiston -> Hallowell -> Bangor -> Rockland -> Eastport -> Saco -> Belfast -> Lewiston
+
+-------------------------------------
+
+List of road connections: 
+Augusta -> {'Bangor': 960, 'Westbrook': 891, 'Lewiston': 211, 'Ellsworth': 747, 'Portland': 12, 'Biddeford': 552}
+Bangor -> {'Augusta': 960, 'Westbrook': 572, 'Lewiston': 891, 'Ellsworth': 726, 'Portland': 570, 'Biddeford': 728}
+Westbrook -> {'Augusta': 891, 'Bangor': 572, 'Lewiston': 605, 'Ellsworth': 574, 'Portland': 576, 'Biddeford': 564}
+Lewiston -> {'Augusta': 211, 'Bangor': 891, 'Westbrook': 605, 'Ellsworth': 317, 'Portland': 589, 'Biddeford': 670}
+Ellsworth -> {'Augusta': 747, 'Bangor': 726, 'Westbrook': 574, 'Lewiston': 317, 'Portland': 91, 'Biddeford': 189}
+Portland -> {'Augusta': 12, 'Bangor': 570, 'Westbrook': 576, 'Lewiston': 589, 'Ellsworth': 91, 'Biddeford': 680}
+Biddeford -> {'Augusta': 552, 'Bangor': 728, 'Westbrook': 564, 'Lewiston': 670, 'Ellsworth': 189, 'Portland': 680}
+
+Running uniform search...
+Found minimal tour after 566 nodes, with total distance 2408:
+Augusta -> Lewiston -> Westbrook -> Bangor -> Biddeford -> Ellsworth -> Portland -> Augusta
+
+Running A* search...
+Found minimal tour after 275 nodes, with total distance 2408:
+Augusta -> Lewiston -> Westbrook -> Bangor -> Biddeford -> Ellsworth -> Portland -> Augusta
+
+-------------------------------------
+
+List of road connections: 
+Brewer -> {'Presque Isle': 219, 'Augusta': 257, 'Caribou': 735, 'Auburn': 149, 'Eastport': 66, 'Lewiston': 965}
+Presque Isle -> {'Brewer': 219, 'Augusta': 428, 'Caribou': 647, 'Auburn': 80, 'Eastport': 525, 'Lewiston': 997}
+Augusta -> {'Brewer': 257, 'Presque Isle': 428, 'Caribou': 851, 'Auburn': 327, 'Eastport': 884, 'Lewiston': 660}
+Caribou -> {'Brewer': 735, 'Presque Isle': 647, 'Augusta': 851, 'Auburn': 651, 'Eastport': 439, 'Lewiston': 680}
+Auburn -> {'Brewer': 149, 'Presque Isle': 80, 'Augusta': 327, 'Caribou': 651, 'Eastport': 612, 'Lewiston': 719}
+Eastport -> {'Brewer': 66, 'Presque Isle': 525, 'Augusta': 884, 'Caribou': 439, 'Auburn': 612, 'Lewiston': 769}
+Lewiston -> {'Brewer': 965, 'Presque Isle': 997, 'Augusta': 660, 'Caribou': 680, 'Auburn': 719, 'Eastport': 769}
+
+Running uniform search...
+Found minimal tour after 553 nodes, with total distance 2471:
+Brewer -> Presque Isle -> Auburn -> Augusta -> Lewiston -> Caribou -> Eastport -> Brewer
+
+Running A* search...
+Found minimal tour after 254 nodes, with total distance 2471:
+Brewer -> Presque Isle -> Auburn -> Augusta -> Lewiston -> Caribou -> Eastport -> Brewer
+
+-------------------------------------
+
+List of road connections: 
+Belfast -> {'Calais': 375, 'Bath': 970, 'Lewiston': 481, 'Waterville': 942, 'Old Town': 600, 'Bangor': 828}
+Calais -> {'Belfast': 375, 'Bath': 667, 'Lewiston': 606, 'Waterville': 919, 'Old Town': 280, 'Bangor': 876}
+Bath -> {'Belfast': 970, 'Calais': 667, 'Lewiston': 418, 'Waterville': 164, 'Old Town': 627, 'Bangor': 368}
+Lewiston -> {'Belfast': 481, 'Calais': 606, 'Bath': 418, 'Waterville': 148, 'Old Town': 362, 'Bangor': 918}
+Waterville -> {'Belfast': 942, 'Calais': 919, 'Bath': 164, 'Lewiston': 148, 'Old Town': 520, 'Bangor': 667}
+Old Town -> {'Belfast': 600, 'Calais': 280, 'Bath': 627, 'Lewiston': 362, 'Waterville': 520, 'Bangor': 135}
+Bangor -> {'Belfast': 828, 'Calais': 876, 'Bath': 368, 'Lewiston': 918, 'Waterville': 667, 'Old Town': 135}
+
+Running uniform search...
+Found minimal tour after 290 nodes, with total distance 1951:
+Belfast -> Lewiston -> Waterville -> Bath -> Bangor -> Old Town -> Calais -> Belfast
+
+Running A* search...
+Found minimal tour after 152 nodes, with total distance 1951:
+Belfast -> Lewiston -> Waterville -> Bath -> Bangor -> Old Town -> Calais -> Belfast
+
+-------------------------------------
+
+List of road connections: 
+Lewiston -> {'Hallowell': 358, 'Gardiner': 840, 'Rockland': 489, 'Biddeford': 346, 'Bangor': 888, 'Bath': 925}
+Hallowell -> {'Lewiston': 358, 'Gardiner': 813, 'Rockland': 415, 'Biddeford': 879, 'Bangor': 313, 'Bath': 819}
+Gardiner -> {'Lewiston': 840, 'Hallowell': 813, 'Rockland': 844, 'Biddeford': 361, 'Bangor': 151, 'Bath': 454}
+Rockland -> {'Lewiston': 489, 'Hallowell': 415, 'Gardiner': 844, 'Biddeford': 348, 'Bangor': 605, 'Bath': 968}
+Biddeford -> {'Lewiston': 346, 'Hallowell': 879, 'Gardiner': 361, 'Rockland': 348, 'Bangor': 622, 'Bath': 504}
+Bangor -> {'Lewiston': 888, 'Hallowell': 313, 'Gardiner': 151, 'Rockland': 605, 'Biddeford': 622, 'Bath': 656}
+Bath -> {'Lewiston': 925, 'Hallowell': 819, 'Gardiner': 454, 'Rockland': 968, 'Biddeford': 504, 'Bangor': 656}
+
+Running uniform search...
+Found minimal tour after 615 nodes, with total distance 2617:
+Lewiston -> Rockland -> Biddeford -> Bath -> Gardiner -> Bangor -> Hallowell -> Lewiston
+
+Running A* search...
+Found minimal tour after 324 nodes, with total distance 2617:
+Lewiston -> Rockland -> Biddeford -> Bath -> Gardiner -> Bangor -> Hallowell -> Lewiston
+
+-------------------------------------
+
+List of road connections: 
+Bath -> {'Brewer': 924, 'Hallowell': 144, 'Old Town': 144, 'Presque Isle': 794, 'Calais': 42, 'Ellsworth': 107}
+Brewer -> {'Bath': 924, 'Hallowell': 962, 'Old Town': 587, 'Presque Isle': 798, 'Calais': 207, 'Ellsworth': 941}
+Hallowell -> {'Bath': 144, 'Brewer': 962, 'Old Town': 152, 'Presque Isle': 193, 'Calais': 451, 'Ellsworth': 478}
+Old Town -> {'Bath': 144, 'Brewer': 587, 'Hallowell': 152, 'Presque Isle': 911, 'Calais': 351, 'Ellsworth': 396}
+Presque Isle -> {'Bath': 794, 'Brewer': 798, 'Hallowell': 193, 'Old Town': 911, 'Calais': 33, 'Ellsworth': 924}
+Calais -> {'Bath': 42, 'Brewer': 207, 'Hallowell': 451, 'Old Town': 351, 'Presque Isle': 33, 'Ellsworth': 261}
+Ellsworth -> {'Bath': 107, 'Brewer': 941, 'Hallowell': 478, 'Old Town': 396, 'Presque Isle': 924, 'Calais': 261}
+
+Running uniform search...
+Found minimal tour after 341 nodes, with total distance 1667:
+Bath -> Hallowell -> Presque Isle -> Calais -> Brewer -> Old Town -> Ellsworth -> Bath
+
+Running A* search...
+Found minimal tour after 178 nodes, with total distance 1667:
+Bath -> Hallowell -> Presque Isle -> Calais -> Brewer -> Old Town -> Ellsworth -> Bath
+
+-------------------------------------
+
+List of road connections: 
+Bangor -> {'Eastport': 296, 'Waterville': 750, 'Augusta': 233, 'Old Town': 923, 'Saco': 691, 'Calais': 119}
+Eastport -> {'Bangor': 296, 'Waterville': 236, 'Augusta': 871, 'Old Town': 315, 'Saco': 482, 'Calais': 414}
+Waterville -> {'Bangor': 750, 'Eastport': 236, 'Augusta': 234, 'Old Town': 556, 'Saco': 902, 'Calais': 86}
+Augusta -> {'Bangor': 233, 'Eastport': 871, 'Waterville': 234, 'Old Town': 918, 'Saco': 795, 'Calais': 962}
+Old Town -> {'Bangor': 923, 'Eastport': 315, 'Waterville': 556, 'Augusta': 918, 'Saco': 349, 'Calais': 697}
+Saco -> {'Bangor': 691, 'Eastport': 482, 'Waterville': 902, 'Augusta': 795, 'Old Town': 349, 'Calais': 204}
+Calais -> {'Bangor': 119, 'Eastport': 414, 'Waterville': 86, 'Augusta': 962, 'Old Town': 697, 'Saco': 204}
+
+Running uniform search...
+Found minimal tour after 239 nodes, with total distance 1690:
+Bangor -> Augusta -> Waterville -> Eastport -> Old Town -> Saco -> Calais -> Bangor
+
+Running A* search...
+Found minimal tour after 128 nodes, with total distance 1690:
+Bangor -> Augusta -> Waterville -> Eastport -> Old Town -> Saco -> Calais -> Bangor
+
+-------------------------------------
+
+List of road connections: 
+Saco -> {'Rockland': 1, 'Augusta': 804, 'Sanford': 628, 'Old Town': 787, 'Caribou': 873, 'Biddeford': 72}
+Rockland -> {'Saco': 1, 'Augusta': 501, 'Sanford': 449, 'Old Town': 603, 'Caribou': 952, 'Biddeford': 755}
+Augusta -> {'Saco': 804, 'Rockland': 501, 'Sanford': 123, 'Old Town': 195, 'Caribou': 12, 'Biddeford': 145}
+Sanford -> {'Saco': 628, 'Rockland': 449, 'Augusta': 123, 'Old Town': 848, 'Caribou': 663, 'Biddeford': 95}
+Old Town -> {'Saco': 787, 'Rockland': 603, 'Augusta': 195, 'Sanford': 848, 'Caribou': 786, 'Biddeford': 947}
+Caribou -> {'Saco': 873, 'Rockland': 952, 'Augusta': 12, 'Sanford': 663, 'Old Town': 786, 'Biddeford': 875}
+Biddeford -> {'Saco': 72, 'Rockland': 755, 'Augusta': 145, 'Sanford': 95, 'Old Town': 947, 'Caribou': 875}
+
+Running uniform search...
+Found minimal tour after 231 nodes, with total distance 1641:
+Saco -> Biddeford -> Sanford -> Caribou -> Augusta -> Old Town -> Rockland -> Saco
+
+Running A* search...
+Found minimal tour after 119 nodes, with total distance 1641:
+Saco -> Biddeford -> Sanford -> Caribou -> Augusta -> Old Town -> Rockland -> Saco
+
+-------------------------------------
+
+List of road connections: 
+Bath -> {'Calais': 535, 'Belfast': 73, 'Brewer': 739, 'Augusta': 741, 'Rockland': 217, 'Eastport': 886}
+Calais -> {'Bath': 535, 'Belfast': 38, 'Brewer': 325, 'Augusta': 967, 'Rockland': 419, 'Eastport': 455}
+Belfast -> {'Bath': 73, 'Calais': 38, 'Brewer': 963, 'Augusta': 262, 'Rockland': 137, 'Eastport': 455}
+Brewer -> {'Bath': 739, 'Calais': 325, 'Belfast': 963, 'Augusta': 725, 'Rockland': 764, 'Eastport': 294}
+Augusta -> {'Bath': 741, 'Calais': 967, 'Belfast': 262, 'Brewer': 725, 'Rockland': 886, 'Eastport': 742}
+Rockland -> {'Bath': 217, 'Calais': 419, 'Belfast': 137, 'Brewer': 764, 'Augusta': 886, 'Eastport': 550}
+Eastport -> {'Bath': 886, 'Calais': 455, 'Belfast': 455, 'Brewer': 294, 'Augusta': 742, 'Rockland': 550}
+
+Running uniform search...
+Found minimal tour after 636 nodes, with total distance 2332:
+Bath -> Rockland -> Calais -> Brewer -> Eastport -> Augusta -> Belfast -> Bath
+
+Running A* search...
+Found minimal tour after 368 nodes, with total distance 2332:
+Bath -> Rockland -> Calais -> Brewer -> Eastport -> Augusta -> Belfast -> Bath
+
+-------------------------------------
+
+List of road connections: 
+South Portland -> {'Brewer': 700, 'Waterville': 282, 'Auburn': 15, 'Belfast': 617, 'Biddeford': 210, 'Old Town': 755}
+Brewer -> {'South Portland': 700, 'Waterville': 253, 'Auburn': 85, 'Belfast': 875, 'Biddeford': 402, 'Old Town': 570}
+Waterville -> {'South Portland': 282, 'Brewer': 253, 'Auburn': 423, 'Belfast': 332, 'Biddeford': 885, 'Old Town': 362}
+Auburn -> {'South Portland': 15, 'Brewer': 85, 'Waterville': 423, 'Belfast': 535, 'Biddeford': 107, 'Old Town': 990}
+Belfast -> {'South Portland': 617, 'Brewer': 875, 'Waterville': 332, 'Auburn': 535, 'Biddeford': 506, 'Old Town': 610}
+Biddeford -> {'South Portland': 210, 'Brewer': 402, 'Waterville': 885, 'Auburn': 107, 'Belfast': 506, 'Old Town': 944}
+Old Town -> {'South Portland': 755, 'Brewer': 570, 'Waterville': 362, 'Auburn': 990, 'Belfast': 610, 'Biddeford': 944}
+
+Running uniform search...
+Found minimal tour after 503 nodes, with total distance 2041:
+South Portland -> Biddeford -> Belfast -> Old Town -> Waterville -> Brewer -> Auburn -> South Portland
+
+Running A* search...
+Found minimal tour after 285 nodes, with total distance 2041:
+South Portland -> Biddeford -> Belfast -> Old Town -> Waterville -> Brewer -> Auburn -> South Portland
+
+-------------------------------------
+
+List of road connections: 
+Ellsworth -> {'Bath': 771, 'Auburn': 348, 'Belfast': 543, 'Saco': 443, 'Augusta': 822, 'Eastport': 374}
+Bath -> {'Ellsworth': 771, 'Auburn': 290, 'Belfast': 610, 'Saco': 382, 'Augusta': 594, 'Eastport': 229}
+Auburn -> {'Ellsworth': 348, 'Bath': 290, 'Belfast': 785, 'Saco': 68, 'Augusta': 921, 'Eastport': 526}
+Belfast -> {'Ellsworth': 543, 'Bath': 610, 'Auburn': 785, 'Saco': 517, 'Augusta': 762, 'Eastport': 202}
+Saco -> {'Ellsworth': 443, 'Bath': 382, 'Auburn': 68, 'Belfast': 517, 'Augusta': 613, 'Eastport': 188}
+Augusta -> {'Ellsworth': 822, 'Bath': 594, 'Auburn': 921, 'Belfast': 762, 'Saco': 613, 'Eastport': 485}
+Eastport -> {'Ellsworth': 374, 'Bath': 229, 'Auburn': 526, 'Belfast': 202, 'Saco': 188, 'Augusta': 485}
+
+Running uniform search...
+Found minimal tour after 1058 nodes, with total distance 2597:
+Ellsworth -> Belfast -> Eastport -> Bath -> Augusta -> Saco -> Auburn -> Ellsworth
+
+Running A* search...
+Found minimal tour after 674 nodes, with total distance 2597:
+Ellsworth -> Belfast -> Eastport -> Bath -> Augusta -> Saco -> Auburn -> Ellsworth
+
+Mean of total expanded nodes for uniform search: 417.71
+Mean of total expanded nodes for A* search: 233.77
